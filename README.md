@@ -14,8 +14,18 @@ Les commandes d'installation depuis le dossier :
 ```
 uv venv
 uv pip install -r requirements.txt
-uv run python main.py
 ```
+
+## Lancer la commande, et la sortie qu'on doit obtenir
+
+```
+uv run python main.py
+
+Sortie
+
+Niveaux : 1
+     niveau  etablissements  ips_moyen  ips_min  ips_max
+0  collèges             173      110.8     69.1    154.1
 
 
 
