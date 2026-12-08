@@ -2,3 +2,9 @@
 
 Ce programme lit les fichiers CSV des collèges et des lycées du Rhône afin de récupérer leurs valeurs d'Indice de Position Sociale. Il calcule pour chaque niveau le nombre d'établissements ainsi que l'IPS moyen, minimum et maximum. Les résultats sont regroupés dans un tableau de synthèse puis enregistrés dans le fichier
 
+## Les données
+
+les deux fichiers sont ips-colleges-rhone.csv et ips-lycees-rhone.csv, une ligne représente un établissement scolaire avec ses caractéristiques (commune, secteur, nom de l'établissement, IPS, etc.), la source (DEPP, data.education.gouv.fr), la licence (Licence Ouverte 2.0).
+Avant d'exécuter le programme, copier les fichiers dans le dossier data/.
+
+
