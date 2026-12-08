@@ -9,7 +9,7 @@ Avant d'exécuter le programme, copier les fichiers dans le dossier data/.
 
 ## Installer
 
-Les commandes pour lancer le programme :
+Les commandes d'installation depuis le dossier :
 
 ```
 uv venv
