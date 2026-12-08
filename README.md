@@ -27,6 +27,16 @@ Niveaux : 1
      niveau  etablissements  ips_moyen  ips_min  ips_max
 0  collèges             173      110.8     69.1    154.1
 
+```
+
+## Résultats
+
+| niveau | etablissements | ips_moyen | ips_min | ips_max |
+| :--- | :---: | :---: | :---: | :---: |
+| collèges | 173 | 110.8 | 69.1 | 154.1 |
+| lycées | 115 | 112.1 | 69.6 | 153.3 |
+
+Les lycées ont un IPS moyen légèrement plus élevé que les collèges (112,1 contre 110,8), mais les deux niveaux présentent des écarts comparables entre les établissements les plus favorisés et les moins favorisés.
 
 
 
